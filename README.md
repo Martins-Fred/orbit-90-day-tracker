@@ -34,18 +34,17 @@ python3 -m http.server 8000
 
 Then visit `http://localhost:8000` in your browser. Stop the local server with **Ctrl+C**.
 
-## Add it to your iPhone without the App Store
+## Open the live app
 
-The simple route is to host it as a website, then add that website to your Home Screen:
+The first version is published here: **[Orbit 90 day tracker](https://martins-fred.github.io/orbit-90-day-tracker/)**.
 
-1. Put the contents of this folder into a GitHub repository.
-2. In that repository, open **Settings → Pages** and publish from the `main` branch and the root folder.
-3. Wait for GitHub Pages to give you the website address. Open that HTTPS address in Safari on your iPhone.
-4. In Safari, tap **Share → Add to Home Screen**. The app will then open from its own icon.
+The source code is in the public [GitHub repository](https://github.com/Martins-Fred/orbit-90-day-tracker). To find the website settings, open that repository, choose **Settings → Pages**, and you will see that GitHub Pages publishes the `main` branch from the root folder. New commits to `main` will trigger another site build.
 
-GitHub Pages is free for public repositories on GitHub Free. With that setup, the source code is visible to anyone, so do not put private data or secrets in the repository. If you want both private code and a hosted site, that may require a paid hosting plan or another host; check the current terms before choosing one. You can also keep the files on your computer and use the local server without publishing them.
+To add it to your iPhone, open the app link in Safari, tap **Share → Add to Home Screen**, then tap **Add**. You do not need the App Store or an Apple developer membership to use this web app on your own phone.
 
-You do **not** have to pay Apple or submit this project to the App Store to use it on your own iPhone this way. Publishing a native app through the App Store is a different route and Apple currently lists its Developer Program at **US$99 per year** (local currency may be available). See [Apple's membership details](https://developer.apple.com/help/account/membership/program-enrollment) and [GitHub Pages setup](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site) for current terms.
+This repository is public so the free GitHub Pages hosting can serve it. Anyone can see the source code. Do not put private notes, passwords, or other personal data in the repository. Your tracker entries are stored in the browser on your device; they are not uploaded to GitHub.
+
+GitHub Pages is free for public repositories on GitHub Free. Publishing a separate native app through Apple's App Store is a different route and Apple currently lists its Developer Program at **US$99 per year** (local currency may be available). See [Apple's membership details](https://developer.apple.com/help/account/membership/program-enrollment) and [GitHub Pages setup](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site) for current terms.
 
 ## How the pieces fit together
 
