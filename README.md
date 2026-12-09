@@ -64,9 +64,9 @@ GitHub Pages is free for public repositories on GitHub Free. Publishing a separa
 5. **Git** keeps a history of your changes. A good first habit is to save a small change as a commit, then you can compare or undo it later.
 6. **A progressive web app (PWA)** is still a website, with a manifest and service worker that let supported browsers install it and cache its files.
 
-## How Fred and Codex made this together
+## Development
 
-Fred and Codex, an AI developer assistant, collaborated as developer colleagues to generate this first version. Fred brought the idea and direction; Codex helped turn it into a working app and explain the code. The project is a shared learning process: Fred can question, change, or reject any design choice, and Codex can help explain each step. The goal is to build the app together while Fred learns the skills behind it.
+I developed this first version with Codex, an AI developer assistant. I brought the idea and direction; Codex helped implement the app and explain the code. I’m using the project to learn the skills behind it.
 
 ## Current limits
 
